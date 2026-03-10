@@ -1,0 +1,28 @@
+.body{
+    text-align: center;
+    /* height: 150vh; */
+    justify-content: space-between;
+}
+.images{
+    width: 340px;
+    display: block;
+    text-align: center;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    /* padding: bo; */
+}
+.links{
+    text-decoration: none;
+    color: black;
+}
+.bt{
+    color: white;
+    background-color: orangered;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+}
